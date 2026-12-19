@@ -9,7 +9,7 @@ def show_menu(miner, file_path):
     data = load_chain(file_path)
     count = len(data["blocks"])
     print(f"\n==My Blockchain==")
-    print(f"\nAuthor: {AUTHOR}")
+    print(f"\nInterface: handmade \nAuthor: {AUTHOR}")
     print(f"Miner: {miner:<15}  file: {file_path:<14}  blocks: {count}")
     print("1. Add a record")
     print("2. Show waiting records")
