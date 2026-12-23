@@ -23,3 +23,24 @@ Prompt:
 
 Result:
 Received git CLI commands (`cd`, `git -c user.name="Gemini" ... commit`, `git pull --rebase`, and `git push origin assignment-1`).
+
+---
+
+# Assignment 2 Prompts Log
+
+Tool used: Gemini
+
+## 1. Checking Assignment 2 compliance (2026-12-23)
+Prompt:
+> Check `/Users/market/Documents/blockchain-assignment-2` to see if everything meets the Assignment 2 requirements.
+> (assignment PDF attached)
+
+Result:
+Received a compliance review of the repository against the Assignment 2 requirements and a list of missing items (uncommitted/unpushed `assignment-2` branch, missing `View:` footer on every screen in `pos_client.py`, missing automatically-written-code line in `README.md`, `PROMPTS.md` not updated for Assignment 2, and missing sections / line number mismatches in `report/draft-2.md`).
+
+## 2. Applying compliance fixes (2026-12-23)
+Prompt:
+> Can you fix what needs to be fixed?
+
+Result:
+Added `va_print_view_footer()` (`View: virtual assistant`) with `# assistant` comments and a top-of-file disclosure comment in `pos_client.py`, added the automatically-written-code line in `README.md`, updated `PROMPTS.md`, and fixed line number ranges plus added required section placeholders in `report/draft-2.md`.
